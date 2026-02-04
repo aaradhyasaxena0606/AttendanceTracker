@@ -66,7 +66,7 @@ const Index = () => {
               Student Management System
             </h1>
             <p className="text-sm md:text-base text-muted-foreground mt-2 max-w-xl mx-auto">
-              Binary Search Tree implementation with attendance tracking and eligibility management
+              Binary Search Tree and Queue implementation with attendance tracking and eligibility management
             </p>
           </div>
 
